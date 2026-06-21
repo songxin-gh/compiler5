@@ -22,6 +22,7 @@ public class MainFrame extends JFrame {
     private StringBuilder expressionBuilder;
     private boolean resultDisplayed;
 
+
     public MainFrame() {
         setTitle("编译原理课程设计 - 简单编译器前端（计算器版）");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
